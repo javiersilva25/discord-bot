@@ -35,15 +35,25 @@ python bot.py
 El bot iniciará sesión y estará listo para usar los comandos.
 
 Comandos Disponibles
+
 Comando	Descripción
+
 $join	Conecta el bot al canal de voz del usuario.
+
 $play <link o búsqueda>	Reproduce audio desde YouTube o agrega canciones a la cola.
+
 $pause	Pausa la reproducción actual.
+
 $resume	Reanuda la reproducción pausada.
+
 $skip	Salta a la siguiente canción en la cola.
+
 $stop	Detiene la reproducción y limpia la cola.
+
 $queue	Muestra la cola actual.
+
 $nowplaying / $np	Muestra la canción en reproducción.
+
 $leave	Desconecta el bot y limpia datos del servidor.
 
 
